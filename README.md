@@ -106,7 +106,7 @@ streamlit run app.py
 
 ## Live App
 
-🔗 **Streamlit App**: *[Add your deployed Streamlit link here]*
+🔗 **Streamlit App**: *https://ml-assignment-2025aa05610.streamlit.app/*
 
 ---
 
@@ -118,3 +118,4 @@ streamlit run app.py
 - XGBoost
 - Pandas, NumPy
 - Matplotlib, Seaborn
+
